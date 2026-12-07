@@ -12,3 +12,6 @@ tsconfig.tsbuildinfo
 
 # Personal notes (contain contact details)
 knowledge_doc.md
+
+# Local handoff notes for coding agents
+HANDOFF.md
